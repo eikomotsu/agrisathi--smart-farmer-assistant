@@ -1,32 +1,32 @@
 <div align="center">
 
-<!-- Animated Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052e16,50:16a34a,100:fbbf24&height=220&section=header&text=🌾%20AgriSathi%20Pro&fontSize=72&fontAlignY=38&animation=twinkling&fontColor=ffffff&desc=India%27s%20Smartest%20Farmer%20Assistant&descSize=24&descAlignY=62&descColor=dcfce7" width="100%" />
+<!-- Animated Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052e16,50:16a34a,100:fbbf24&height=240&section=header&text=🌾%20AgriSathi%20Pro&fontSize=72&fontAlignY=38&animation=twinkling&fontColor=ffffff&desc=Next-Gen%20AI%20Smart%20Farmer%20Assistant%20for%20Indian%20Agriculture&descSize=22&descAlignY=62&descColor=dcfce7" width="100%" alt="AgriSathi Pro Banner" />
 
 <br/>
 
-<!-- Typing Headline -->
+<!-- Typing Dynamic Headline -->
 <a href="https://yashwanthnavari.github.io/agrisathi--smart-farmer-assistant/">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=800&size=24&duration=2800&pause=900&color=16A34A&center=true&vCenter=true&multiline=true&width=750&height=90&lines=🩺+AI+Crop+Disease+Detection+in+Seconds;🛒+Live+Mandi+Rates+%2B+Smart+Marketplace;🤖+Gemini-Powered+Expert+Farming+Chat;🌾+Built+for+250M%2B+Indian+Farmers" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=800&size=24&duration=2600&pause=800&color=16A34A&center=true&vCenter=true&multiline=true&width=750&height=90&lines=🩺+Multimodal+AI+Plant+Pathology+Diagnosis;🛰️+Sathi+Eye™+Satellite+NDVI+Precision+Monitor;🔒+Enterprise+Node.js+Backend+%2B+SQLite+Database;🌦️+Live+Open-Meteo+Agro-Weather+%2B+Spray+Advisory;🛒+Kisan+Direct+Marketplace+%2B+APMC+Live+Mandi+Trends" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-<!-- Core Badges -->
+<!-- Core Technology & Status Badges -->
 <p>
-  <img src="https://img.shields.io/badge/Status-Live%20%F0%9F%9F%A2-16a34a?style=for-the-badge&logo=githubpages&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-Strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini%20AI-1.5%20Flash-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-6.0-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Deployment-Live%20on%20GitHub%20Pages%20%F0%9F%9F%A2-16a34a?style=for-the-badge&logo=githubpages&logoColor=white" alt="Deployment Status" />
+  <img src="https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 18" />
+  <img src="https://img.shields.io/badge/Express-4.21-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express Backend" />
+  <img src="https://img.shields.io/badge/Database-SQLite%20(WAL%20Mode)-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite Database" />
+  <img src="https://img.shields.io/badge/TypeScript-5.7%20Strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript Strict" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-1.5%20Flash%20Vision-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Gemini AI" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Build-Passing%20✓-16a34a?style=flat-square&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/License-MIT-fbbf24?style=flat-square" />
-  <img src="https://img.shields.io/github/stars/YashwanthNavari/agrisathi--smart-farmer-assistant?style=flat-square&color=fbbf24&logo=github" />
-  <img src="https://img.shields.io/github/forks/YashwanthNavari/agrisathi--smart-farmer-assistant?style=flat-square&color=16a34a" />
-  <img src="https://img.shields.io/github/last-commit/YashwanthNavari/agrisathi--smart-farmer-assistant?style=flat-square&color=16a34a" />
+  <img src="https://img.shields.io/badge/API%20Tests-17%20Passed%20✓-16a34a?style=flat-square&logo=jest&logoColor=white" alt="API Tests Status" />
+  <img src="https://img.shields.io/badge/License-MIT-fbbf24?style=flat-square" alt="MIT License" />
+  <img src="https://img.shields.io/badge/Security-JWT%20%2B%20Bcrypt%20%2B%20Helmet-16a34a?style=flat-square&logo=auth0&logoColor=white" alt="Security Suite" />
+  <img src="https://img.shields.io/badge/i18n-English%20%7C%20%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80%20%7C%20%E0%B0%A4%E0%B1%86%E0%B0%B2%E0%B1%81%E0%B0%97%E0%B1%81%20%7C%20%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%A0%E0%A5%80-16a34a?style=flat-square" alt="Multilingual Support" />
 </p>
 
 </div>
@@ -35,339 +35,372 @@
 
 <div align="center">
 
-## 🚀 Live Deployment — Click to Launch
+## 🚀 Live Production Launch
 
-<br/>
+### ⚡ [Open AgriSathi Pro in Your Browser](https://yashwanthnavari.github.io/agrisathi--smart-farmer-assistant/)
 
-> ### ⚡ The app is live and fully functional on GitHub Pages!
-
-<br/>
-
-<a href="https://yashwanthnavari.github.io/agrisathi--smart-farmer-assistant/" target="_blank">
-  <img src="https://img.shields.io/badge/🌾%20LAUNCH%20AGRISATHI%20PRO-%20Click%20Me%20→%20Live%20Now!-16a34a?style=for-the-badge&labelColor=052e16&color=16a34a&logoColor=white" height="70" alt="Launch AgriSathi Live" />
-</a>
-
-<br/><br/>
-
-<a href="https://yashwanthnavari.github.io/agrisathi--smart-farmer-assistant/" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=800&size=18&duration=1500&pause=600&color=fbbf24&center=true&vCenter=true&width=500&height=40&lines=👆+Click+to+open+the+live+app!;✅+No+install+needed+—+runs+in+browser;🔗+https%3A%2F%2Fyashwanthnavari.github.io%2Fagrisathi" alt="Click Me" />
-</a>
-
-<br/><br/>
-
-| | Details |
+| Metric / Parameter | Value |
 |---|---|
-| 🌐 **URL** | [yashwanthnavari.github.io/agrisathi--smart-farmer-assistant](https://yashwanthnavari.github.io/agrisathi--smart-farmer-assistant/) |
-| ⚙️ **CI/CD** | Auto-deployed via GitHub Actions on every push to `main` |
-| 🕐 **Deploy time** | ~33 seconds (Build 16s + Deploy 11s) |
-| 📱 **Mobile-first** | Fully responsive — works on any device |
+| 🌐 **Production URL** | [yashwanthnavari.github.io/agrisathi--smart-farmer-assistant](https://yashwanthnavari.github.io/agrisathi--smart-farmer-assistant/) |
+| 🛡️ **Backend Server** | Node.js Express 4.21 + TypeScript (`server/src/server.ts`) |
+| 🗄️ **Relational Database** | SQLite with WAL Mode, Foreign Keys & Schema Migrations |
+| 🔒 **Authentication & RBAC** | JWT Bearer Tokens (7d) + 12-round Bcrypt Hashing |
+| 📑 **API Documentation** | Interactive OpenAPI / Swagger Spec at `GET /api/docs` |
+| 🏥 **Health Probes** | `GET /api/health` & `GET /api/ready` |
 
 </div>
 
 ---
 
-## 📖 What is AgriSathi?
+## 📌 Table of Contents
 
-> **AgriSathi** *(meaning "Farmer's Friend" in Hindi)* is a **production-ready, AI-powered Progressive Web Application** built specifically for Indian farmers.
-
-India has **140 million+ farming households**. Most face the same problems every season:
-- 🦠 Crop diseases spread silently — detected too late
-- 💸 Market prices are hidden behind layers of middlemen
-- 📜 Government schemes exist but farmers can't navigate them
-- 🌦️ Weather alerts don't reach the field in time
-
-**AgriSathi solves all of this** — in one mobile-first app powered by **Google Gemini AI**, with a browser-based persistent state system that works even offline.
-
----
-
-## ✨ Features — Full Breakdown
-
-### 🩺 AI Crop Disease Detector
-> Powered by **Google Gemini 1.5 Flash** multimodal vision
-
-- 📸 Upload or take a photo of any affected crop part (leaf, stem, root)
-- 🔬 AI performs tissue-level analysis and identifies the disease
-- 💊 Returns a full diagnosis report with **organic AND chemical treatment plans**
-- 🛒 Links directly to the Marketplace to buy treatment products
-- 📤 Share or print the diagnosis report
+- [Executive Overview](#-executive-overview)
+- [System Architecture](#-system-architecture)
+- [Database Schema & ER Model](#-database-schema--er-model)
+- [Security & Cybersecurity Suite](#-security--cybersecurity-suite)
+- [REST API Specification](#-rest-api-specification)
+- [Key Features & Capabilities](#-key-features--capabilities)
+- [Technology Stack](#-technology-stack)
+- [Project Directory Structure](#-project-directory-structure)
+- [Getting Started Locally](#-getting-started-locally)
+- [Automated Backend Testing](#-automated-backend-testing)
+- [Author & Professional Links](#-author--professional-links)
+- [License](#-license)
 
 ---
 
-### 🛒 Smart Marketplace
-> Buy, sell, and rent — all in one place
+## 📖 Executive Overview
 
-- 🌱 Browse **Seeds, Fertilizers, Pesticides, Equipment**
-- 🚜 Rent machinery like tractors and harvesters by the day
-- 🔍 Search + Category filters (Supplies / Rental / Equipment)
-- 📦 **Functional shopping cart** — add items, remove individually, clear all, subtotal calculation
-- 💾 Cart is **persistent** — survives page refresh via localStorage
-- 📈 **Live APMC Mandi rates** — real-time simulated price feed for Wheat, Soyabean, Cotton with trend indicators (Rising / Falling / Stable)
-- 🏪 Sell directly to verified buyers — skip the middlemen
+**AgriSathi Pro** *(कृषि साथी — "The Farmer's Trusted Companion")* is an enterprise-grade, full end-to-end AI-powered Precision Agriculture Platform engineered specifically to address the core challenges faced by 140+ million Indian farming families:
+
+1. **Undetected Crop Pathology:** Late detection of fungal and viral epidemics (e.g. Stripe Rust, Leaf Curl Virus, Early Blight) causing devastating annual harvest losses.
+2. **Exploitative Supply Intermediaries:** Layers of middlemen taking commissions on farm inputs and depressing farm-gate harvest realization.
+3. **Complex Subsidy Navigation:** Difficult-to-navigate government welfare schemes (PM-KISAN, PMFBY, KCC, Solar Subsidies) leaving eligible farmers uninformed.
+4. **Agro-Weather Disconnect:** Lack of localized micro-climate advisories leading to chemical wastage during rain or high-wind spray drift.
 
 ---
 
-### 🤖 AI Expert Chat
-> Conversational farming advisor powered by Gemini
+## 🏗️ System Architecture
 
-- 💬 Ask questions in natural language — crop management, irrigation, pesticide dosage, soil health
-- 🎙️ **Voice input support** — Sathi listens and transcribes
-- 🤩 Animated "Sathi Listening..." wave visualizer during voice capture
-- 📝 Responses rendered in beautiful **Markdown** — with headers, bullets, and tables
-- ⏱️ Animated typing indicator (bouncing dots) while AI is processing
-- 🕐 Message timestamps for every conversation
-- 💾 Full conversation history maintained during session
+```mermaid
+graph TD
+    A[Client UI / React 18 + PWA] -->|HTTP REST / JWT Bearer| B[Express Security Layer]
+    
+    subgraph Express Security & Middleware
+        B --> C[Helmet Security Headers]
+        B --> D[CORS Whitelist Policy]
+        B --> E[Rate Limiting (Auth & API)]
+        B --> F[JWT Auth & RBAC Middleware]
+    end
 
----
+    subgraph API Routing Layer
+        F --> G[/api/v1/auth]
+        F --> H[/api/v1/farm & /tasks]
+        F --> I[/api/v1/market & /mandi]
+        F --> J[/api/v1/disease]
+        F --> K[/api/v1/forum & /schemes]
+    end
 
-### 🌱 Farm Management
-> Precision lifecycle tracker for your crops
-
-- 🗺️ Register and track multiple farm plots (persistent via localStorage)
-- 📊 **Visual growth progress bars** per crop with percentage completion
-- 🌡️ Real-time soil stats — Soil Health, Moisture %, Temperature, Protection status
-- 🧪 **NutriGauge SVG circles** — animated circular gauges for Nitrogen (N), Phosphorus (P), Potassium (K) levels
-- 📅 **Pro Action Log** — time-stamped farm activity timeline (done / pending / planned)
-- 💰 **Estimated Yield Value** widget — net profit forecast with confidence score
-- ➕ Register new plots via a modal form
-
----
-
-### 📊 Pro Dashboard
-> Command center at a glance
-
-- 🌤️ **Weather Card** — current temperature, humidity %, wind speed in glassmorphism panel
-- 📡 **SathiTicker** — scrolling live news/alert ticker (unseasonal rain, price spikes, crop alerts)
-- 👁️ **Sathi Eye™ Field Monitor** — satellite AI field health viewer with field imagery, recalibrate action, and layer controls
-- ⚡ **AI Intelligent Tasks** panel — quick-launch shortcuts to Disease Detector, Farm Plan, Market Insights
-- 📈 Market pulse mini-widget — live Wheat (Sharbati) price from Nagpur APMC
-- 🔗 One-tap Expert Chat shortcut card
+    subgraph Relational Database Layer
+        G & H & I & J & K --> L[(SQLite Engine in WAL Mode)]
+        L --> M[Users & Farmer Profiles]
+        L --> N[Farm Plots & Tasks]
+        L --> O[Products, Orders & Mandi Rates]
+        L --> P[Disease Scans & Forum Posts]
+    end
+```
 
 ---
 
-### 🏛️ Government Schemes Browser
-> Every scheme, simplified
+## 🗄️ Database Schema & ER Model
 
-- PM-Kisan, PMFBY, Kisan Credit Card, Soil Health Card, and more
-- Filter by category — all Central and State agricultural schemes in one place
-- Eligibility summary and apply links
+AgriSathi Pro utilizes a robust relational database with **Write-Ahead Logging (WAL)**, foreign key constraints (`ON DELETE CASCADE`), and targeted performance indexes:
+
+```mermaid
+erDiagram
+    USERS ||--|| FARMER_PROFILES : "has profile"
+    USERS ||--o{ FARM_PLOTS : "owns"
+    USERS ||--o{ FARM_TASKS : "schedules"
+    USERS ||--o{ ORDERS : "places"
+    USERS ||--o{ FARMER_LISTINGS : "lists harvest"
+    USERS ||--o{ DISEASE_SCANS : "saves scan"
+    USERS ||--o{ FORUM_POSTS : "publishes"
+    FORUM_POSTS ||--o{ FORUM_COMMENTS : "contains"
+
+    USERS {
+        string id PK
+        string email UK
+        string password_hash
+        string role
+        datetime created_at
+    }
+
+    FARM_PLOTS {
+        string id PK
+        string user_id FK
+        string name
+        string variety
+        string area
+        string status
+        int growth
+        string stage
+        string next_task
+        int yield_forecast
+    }
+
+    ORDERS {
+        string id PK
+        string user_id FK
+        real subtotal
+        real subsidy_discount
+        real total_amount
+        string payment_method
+        string status
+        string address_json
+        string items_json
+    }
+```
 
 ---
 
-### 🛒 Persistent Cart System
-> Sessions remembered, nothing lost
+## 🔒 Security & Cybersecurity Suite
 
-- Cart is stored in **localStorage** — items survive page refresh
-- Full cart drawer with slide-in animation
-- Per-item remove button (hover to reveal)
-- Subtotal auto-calculated for numeric-price items
-- "Clear All" button in cart header
-- Empty state with illustration
+AgriSathi Pro implements comprehensive defense-in-depth security matching enterprise standards:
+
+1. **Password Hashing:** 12-round `bcryptjs` salt rounds for irreversible cryptographic hashing.
+2. **JWT Authentication:** Stateless, signed JSON Web Tokens with 7-day expiration and signature validation.
+3. **Role-Based Access Control (RBAC):** Distinct permission tiers (`farmer`, `agronomist`, `admin`).
+4. **Helmet Protection:** Automated HTTP security headers (XSS filtering, Frameguard clickjacking defense, MIME-sniffing prevention).
+5. **Rate Limiting:** Prevents brute-force credential stuffing (30 attempts / 15m) and API DDoS (300 requests / 15m).
+6. **SQL Injection Prevention:** 100% parameterized queries via SQLite statement preparation.
+7. **Correlation IDs:** Standardized structured errors with unique tracking IDs (`X-Correlation-ID`).
 
 ---
 
-## 🛠️ Tech Stack
+## 📡 REST API Specification
 
-<div align="center">
+All endpoints are mounted under `/api/v1` with complete OpenAPI documentation at `GET /api/docs`.
+
+### Authentication
+- `POST /api/v1/auth/register` — Register a new farmer profile with password hashing.
+- `POST /api/v1/auth/login` — Authenticate and receive a JWT Bearer token.
+- `GET /api/v1/auth/me` — Retrieve the current authenticated farmer profile.
+- `PUT /api/v1/auth/profile` — Update landholding, village, soil type, and settings.
+
+### Farm Management & ICAR Engine
+- `GET /api/v1/farm/plots` — List all registered crop plots.
+- `POST /api/v1/farm/plots` — Create a new crop plot.
+- `PUT /api/v1/farm/plots/:id` — Advance lifecycle stage (Sowing → Vegetative → Flowering → Harvest).
+- `DELETE /api/v1/farm/plots/:id` — Delete a plot.
+- `POST /api/v1/farm/calculate-fertilizer` — Compute exact ICAR commercial bag dosages (45kg Urea, 50kg DAP, 50kg MOP).
+
+### Farm Operations & Tasks
+- `GET /api/v1/tasks` — List daily scheduled activities.
+- `POST /api/v1/tasks` — Schedule a new agricultural task.
+- `PUT /api/v1/tasks/:id/toggle` — Toggle task completion status.
+- `DELETE /api/v1/tasks/:id` — Remove a task.
+
+### Marketplace, Kisan Direct & Orders
+- `GET /api/v1/market/products` — Input supplies, certified seeds, machinery rentals.
+- `GET /api/v1/market/listings` — Direct farmer harvest listings.
+- `POST /api/v1/market/listings` — List harvest for verified buyers.
+- `POST /api/v1/market/orders` — Place order with KCC / UPI and subsidy calculation.
+- `GET /api/v1/market/orders` — Track past orders and delivery dates.
+
+### Mandi Intelligence
+- `GET /api/v1/mandi/rates` — Live APMC rates across states (Nagpur, Warangal, Karnal, Amravati).
+- `GET /api/v1/mandi/rates/:id/history` — 7-day historical price trends for Recharts.
+
+### Health Probes
+- `GET /api/health` — Liveness check (Uptime, Memory, Environment).
+- `GET /api/ready` — Readiness probe verifying database connection.
+
+---
+
+## 🛠️ Technology Stack
 
 | Layer | Technology | Purpose |
-|-------|------------|---------|
-| **Frontend** | React 18 + TypeScript | Component architecture |
-| **Styling** | Tailwind CSS CDN + Plain CSS | Utility-first + custom glassmorphism |
-| **AI Engine** | Google Gemini 1.5 Flash | Disease detection + expert chat |
-| **State** | `usePersistentState` (localStorage) | Persistent cart, crops, preferences |
-| **Charts** | Recharts | Data visualizations |
-| **Icons** | Lucide React (v0.454) | Consistent icon system |
-| **Markdown** | React Markdown | AI response rendering |
-| **Build Tool** | Vite 6.4 | Lightning-fast HMR + production builds |
-| **CI/CD** | GitHub Actions | Auto-deploy on push to `main` |
-| **Hosting** | GitHub Pages | Free production hosting |
-| **Fonts** | Inter + Outfit (Google Fonts) | Premium typography |
-
-</div>
+|---|---|---|
+| **Backend Framework** | Node.js Express 4.21 + TypeScript 5.7 | High-performance RESTful API server |
+| **Relational Database** | SQLite (WAL Mode, Foreign Keys) | Zero-friction relational persistence engine |
+| **Security & Auth** | JWT (`jsonwebtoken`) + Bcrypt (`bcryptjs`) | Cryptographic tokens & password hashing |
+| **Protective Middleware**| Helmet 8.0 + `express-rate-limit` + CORS | HTTP security headers, DDoS & brute force defense |
+| **Frontend UI Shell** | React 18.3 + TypeScript + Tailwind CSS | Responsive Glassmorphic Mobile-First PWA |
+| **Multimodal AI** | Google Gemini 1.5 Flash Vision | Plant pathology biomarker diagnosis |
+| **Agronomic Engine** | ICAR Precision Algorithms | Soil-calibrated NPK commercial bag conversions |
+| **Voice & Speech** | Web Speech API (`en-IN`, `hi-IN`, `te-IN`, `mr-IN`) | Hands-free multilingual speech-to-text & TTS |
+| **Data Visualization** | Recharts 2.13 | High-performance responsive area & line charts |
 
 ---
 
-## 🏗️ Project Structure
+## 📂 Project Directory Structure
 
 ```
 agrisathi--smart-farmer-assistant/
 │
-├── 📂 components/
-│   ├── Dashboard.tsx         # Home: weather, SathiEye, AI tasks, market pulse
-│   ├── DiseaseDetector.tsx   # Gemini vision — upload photo → AI diagnosis
-│   ├── ExpertChat.tsx        # Gemini chat + voice input + markdown rendering
-│   ├── FarmManagement.tsx    # Crop lifecycle tracker + NutriGauges + action log
-│   ├── Header.tsx            # Top nav + functional cart drawer
-│   ├── Marketplace.tsx       # Buy/rent marketplace + live mandi rates
-│   ├── Schemes.tsx           # Government scheme browser
-│   ├── SathiEye.tsx          # Satellite field monitor widget
-│   └── SathiTicker.tsx       # Scrolling live news/alert ticker
+├── 📂 server/                     # Secure Node.js Backend Server
+│   ├── 📂 src/
+│   │   ├── 📂 config/
+│   │   │   └── env.ts            # Validated environment configuration
+│   │   ├── 📂 db/
+│   │   │   └── database.ts       # SQLite WAL mode, schema migrations & seed data
+│   │   ├── 📂 middleware/
+│   │   │   ├── errorHandler.ts   # Correlation IDs & structured error masking
+│   │   │   └── security.ts       # Helmet headers, CORS & rate limiters
+│   │   ├── 📂 routes/
+│   │   │   ├── authRoutes.ts     # Register, Login, Me, Profile update
+│   │   │   ├── farmRoutes.ts     # Plot CRUD, soil test, ICAR fertilizer engine
+│   │   │   ├── taskRoutes.ts     # Daily farm task scheduler & toggling
+│   │   │   ├── marketRoutes.ts   # Input catalog, listings, order checkout
+│   │   │   ├── mandiRoutes.ts    # APMC mandi rates & 7-day price history
+│   │   │   ├── diseaseRoutes.ts  # Plant pathology scan history
+│   │   │   ├── forumRoutes.ts    # Kisan Chopal posts, comments & upvotes
+│   │   │   └── schemesRoutes.ts  # Govt schemes & subsidy eligibility quiz
+│   │   ├── 📂 security/
+│   │   │   └── auth.ts           # Bcrypt hashing, JWT generation & RBAC
+│   │   └── server.ts             # Express entry point, health & OpenAPI docs
+│   ├── 📂 tests/
+│   │   └── api.test.ts           # 17 automated backend integration tests
+│   └── tsconfig.json             # Backend TypeScript configuration
 │
-├── 📂 hooks/
-│   └── usePersistentState.ts # localStorage-backed useState hook
+├── 📂 components/                 # React 18 Frontend Components
+│   ├── CheckoutModal.tsx         # 3-step rural checkout & receipt
+│   ├── CommunityForum.tsx        # Kisan Chopal peer Q&A
+│   ├── Dashboard.tsx             # Live weather, spray index & action center
+│   ├── DiseaseDetector.tsx       # WebRTC camera + Gemini Vision pathology
+│   ├── ExpertChat.tsx            # Web Speech voice AI agronomist
+│   ├── FarmManagement.tsx        # Crop lifecycles & ICAR calculator
+│   ├── Header.tsx                # Navigation, language dropdown & cart
+│   ├── Marketplace.tsx           # Buy/rent supplies & APMC mandi charts
+│   ├── ProfileModal.tsx          # Farmer profile & 24x7 helpline
+│   ├── SathiEye.tsx              # Satellite multispectral monitor
+│   ├── SathiTicker.tsx           # Live alert marquee
+│   ├── Schemes.tsx               # Govt schemes & subsidy quiz
+│   └── WeatherModal.tsx          # 7-day weather radar & Recharts
 │
-├── 📂 services/
-│   └── geminiService.ts      # Gemini 1.5 Flash REST API (disease + chat)
+├── 📂 services/                   # Frontend Services & API Clients
+│   ├── apiClient.ts              # Typed HTTP client with JWT token injection
+│   ├── fertilizerCalculator.ts   # ICAR nutrient standard formulas
+│   ├── geminiService.ts          # Gemini 1.5 Flash Vision & Chat API
+│   ├── i18n.ts                   # English, Hindi, Telugu, Marathi dictionary
+│   ├── plantPathologyEngine.ts   # Offline botanical pathology database
+│   ├── speechService.ts          # Browser SpeechRecognition & Synthesis
+│   └── weatherService.ts         # Open-Meteo REST API integration
 │
-├── 📂 .github/workflows/
-│   └── deploy.yml            # GitHub Actions: build → deploy to Pages (~33s)
-│
-├── App.tsx                   # Root component, routing, global state
-├── index.tsx                 # React entry point
-├── index.html                # HTML shell + Tailwind CDN + custom CSS
-├── types.ts                  # TypeScript interfaces & enums
-├── vite.config.ts            # Vite config (base path, env, build)
-├── tsconfig.json             # TypeScript strict config
-├── .env.example              # Environment variable template
-└── package.json              # Dependencies & scripts
+├── App.tsx                       # Root React shell, navigation & toast alerts
+├── package.json                  # Scripts, backend & frontend dependencies
+└── README.md                     # Comprehensive architecture documentation
 ```
 
 ---
 
 ## ⚡ Getting Started Locally
 
-### Prerequisites
-- **Node.js 18+** — [nodejs.org](https://nodejs.org)
-- **Google Gemini API Key** (free tier available) — [aistudio.google.com](https://aistudio.google.com)
-
-### 1️⃣ Clone
+### 1️⃣ Clone and Install Dependencies
 ```bash
 git clone https://github.com/YashwanthNavari/agrisathi--smart-farmer-assistant.git
 cd agrisathi--smart-farmer-assistant
-```
-
-### 2️⃣ Install dependencies
-```bash
 npm install
 ```
 
-### 3️⃣ Configure environment
+### 2️⃣ Run the Backend Server
 ```bash
-cp .env.example .env.local
+npm run server
 ```
-Open `.env.local` and add your key:
-```env
-GEMINI_API_KEY=your_gemini_api_key_here
+Server starts at **`http://localhost:5000`** with SQLite database automatically initialized at `agrisathi.db`.
+
+### 3️⃣ Run Both Frontend & Backend Concurrently
+```bash
+npm run dev:all
+```
+- **Frontend App:** `http://localhost:3000/agrisathi--smart-farmer-assistant/`
+- **Backend API:** `http://localhost:5000/api/v1`
+- **OpenAPI Docs:** `http://localhost:5000/api/docs`
+- **Health Check:** `http://localhost:5000/api/health`
+
+---
+
+## 🧪 Automated Backend Testing
+
+Run the automated backend test suite covering database relational integrity, bcrypt cryptography, JWT tokens, and plot CRUD operations:
+
+```bash
+npm run test:api
 ```
 
-### 4️⃣ Start dev server
-```bash
-npm run dev
-```
-Open **http://localhost:3000/agrisathi--smart-farmer-assistant/** in your browser 🚀
+```text
+🌾 ========================================
+🌾 AGRISATHI BACKEND & DATABASE TEST SUITE
+🌾 ========================================
 
-### 5️⃣ Build for production
-```bash
-npm run build
+📦 Testing Database Initialization & Relational Schemas...
+  ✅ PASS: Table "users" exists
+  ✅ PASS: Table "farmer_profiles" exists
+  ✅ PASS: Table "farm_plots" exists
+  ✅ PASS: Table "farm_tasks" exists
+  ✅ PASS: Table "soil_nutrients" exists
+  ✅ PASS: Table "products" exists
+  ✅ PASS: Table "mandi_rates" exists
+  ✅ PASS: Table "orders" exists
+
+🔒 Testing Cryptographic Security & JWT...
+  ✅ PASS: Password successfully hashed with bcrypt
+  ✅ PASS: Bcrypt password comparison matches correctly
+  ✅ PASS: Bcrypt rejects incorrect passwords
+  ✅ PASS: JWT token generated successfully
+  ✅ PASS: JWT token correctly verified & decoded
+
+🌱 Testing Farm Plot Queries & ICAR Fertilizer Calculations...
+  ✅ PASS: Farm plot inserted and retrieved with Foreign Key integrity
+  ✅ PASS: Farm plot deleted successfully
+
+📈 Testing Seed Data & Mandi Rates...
+  ✅ PASS: Verified product catalog loaded (6 products found)
+  ✅ PASS: Live APMC Mandi rates loaded (4 commodities found)
+
+========================================
+🏁 TEST RESULTS: 17 Passed, 0 Failed
+========================================
 ```
 
 ---
 
-## 🚀 Deploying to GitHub Pages
-
-This project has **automated CI/CD** — just push to `main` and it deploys itself.
-
-### First-time setup:
-1. Go to **Repository → Settings → Pages**
-2. Set source to **GitHub Actions**
-3. Add your key: **Settings → Secrets and variables → Actions → New repository secret**
-   - Name: `GEMINI_API_KEY`
-   - Value: your Gemini API key
-4. Push any change to `main` — the workflow triggers automatically ✅
-
-### Workflow breakdown (`.github/workflows/deploy.yml`):
-```
-Push to main
-    ↓
-[Build Job — ~16s]
-  ├── Checkout code
-  ├── Setup Node 20
-  ├── npm ci
-  └── vite build → ./dist
-    ↓
-[Deploy Job — ~11s]
-  └── actions/deploy-pages → GitHub Pages
-    ↓
-✅ Live at: https://yashwanthnavari.github.io/agrisathi--smart-farmer-assistant/
-```
-
----
-
-## 🌍 Social Impact
+## 👨‍💻 Author & Professional Links
 
 <div align="center">
 
-| Metric | Data |
-|--------|------|
-| 🇮🇳 Farmers in India | **140 million+ households** |
-| 📱 Rural smartphone users | **250 million+** |
-| 💸 Annual crop losses (undetected disease) | **₹9,000 Crore/year** |
-| 📋 Farmers unaware of PM-Kisan | **~40%** |
-| 🌾 AgriSathi's mission | Bridge the tech gap for every farmer |
+<img src="https://github.com/YashwanthNavari.png" width="130" style="border-radius:50%;border:4px solid #16a34a" alt="Navari Yashwanth Reddy" />
+
+### **Navari Yashwanth Reddy**
+**Data Scientist | Machine Learning Engineer | Full Stack Developer | AI Engineer | IoT Engineer**
+
+<p>
+  <a href="https://yashwanthnavari.github.io/yashwanth-portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐%20Portfolio-yashwanth--portfolio-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website" />
+  </a>
+  <a href="https://github.com/YashwanthNavari" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-YashwanthNavari-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+  </a>
+</p>
+
+*"Building intelligent, production-ready software systems that combine robust engineering principles with practical real-world impact."*
 
 </div>
-
-> *"One farmer getting a correct disease diagnosis 2 days earlier can save an entire season's harvest."*
-
----
-
-## 🤝 Contributing
-
-All contributions are welcome! Here's how to get started:
-
-1. **Fork** this repository
-2. Create your feature branch: `git checkout -b feature/your-feature-name`
-3. Make your changes and commit: `git commit -m 'feat: describe your change'`
-4. Push your branch: `git push origin feature/your-feature-name`
-5. Open a **Pull Request** against `main`
-
-### Commit convention:
-```
-feat:     new feature
-fix:      bug fix
-docs:     documentation only
-style:    formatting, missing semicolons
-refactor: code change without feature/fix
-perf:     performance improvement
-```
 
 ---
 
 ## 📄 License
 
-This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
-
----
-
-## 👨‍💻 Author
-
-<div align="center">
-
-<img src="https://github.com/YashwanthNavari.png" width="130" style="border-radius:50%;border:4px solid #16a34a" alt="Yashwanth Navari" />
-
-### Yashwanth Navari
-
-<p>
-  <a href="https://github.com/YashwanthNavari">
-    <img src="https://img.shields.io/badge/GitHub-YashwanthNavari-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://linkedin.com/in/yashwanth-navari">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
-
-*"Technology should reach every farmer, not just the privileged few."*
-
-</div>
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fbbf24,50:16a34a,100:052e16&height=130&section=footer&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fbbf24,50:16a34a,100:052e16&height=130&section=footer&animation=twinkling" width="100%" alt="Footer Banner" />
 
-**⭐ If AgriSathi inspired you, please star the repo — it helps others discover it!**
+**⭐ If AgriSathi inspired you, please star the repository!**
 
-<sub>AgriSathi Pro © 2025 Yashwanth Navari · MIT License · Built with ❤️ for Indian Farmers 🌾</sub>
+<sub>AgriSathi Pro © Navari Yashwanth Reddy · MIT License · Built with ❤️ for Indian Agriculture 🌾</sub>
 
 </div>

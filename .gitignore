@@ -33,3 +33,12 @@ dist-ssr
 
 # OS files
 Thumbs.db
+
+# SQLite Temporary Journals
+*.db-shm
+*.db-wal
+
+# Agent Context & Skills (Local Only)
+skills.md
+skills.md/
+skills.md/**

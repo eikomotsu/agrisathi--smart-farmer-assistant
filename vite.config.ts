@@ -7,7 +7,7 @@ export default defineConfig(({ mode }) => {
   const apiKey = env.GEMINI_API_KEY || env.API_KEY || '';
 
   return {
-    base: '/agrisathi--smart-farmer-assistant/',
+    base: process.env.VERCEL || process.env.NODE_ENV === 'development' ? '/' : '/agrisathi--smart-farmer-assistant/',
     server: {
       port: 3000,
       host: '0.0.0.0',
